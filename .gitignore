@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+*.turbo_part
+*.turbo_state.json
